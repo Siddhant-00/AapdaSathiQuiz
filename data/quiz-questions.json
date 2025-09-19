@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "question": "What should you do during an earthquake?",
+    "options": ["Run outside immediately", "Drop, Cover, Hold", "Stand near windows", "Use the elevator"],
+    "answer": "Drop, Cover, Hold",
+    "correctMsg": "🎉 Correct! Drop, Cover, and Hold is the safest action during an earthquake!",
+    "wrongMsg": "⚠️ Wrong! Running outside is dangerous due to falling debris. Remember: Drop, Cover, Hold!"
+  },
+  {
+    "id": 2,
+    "question": "During a flood, where should you go?",
+    "options": ["Low-lying areas", "Higher ground", "Underground parking", "Near the river"],
+    "answer": "Higher ground",
+    "correctMsg": "🌊 Perfect! Higher ground keeps you safe from rising water.",
+    "wrongMsg": "🚨 Not safe! Low-lying areas are most at risk during floods. Always seek higher ground!"
+  },
+  {
+    "id": 3,
+    "question": "What is the first thing to do in case of a fire?",
+    "options": ["Gather belongings", "Call 911 and evacuate", "Open windows", "Hide in bathroom"],
+    "answer": "Call 911 and evacuate",
+    "correctMsg": "🔥 Excellent! Alert authorities and get out safely - that's the priority!",
+    "wrongMsg": "❌ Wrong! Your safety comes first. Call 911 and evacuate immediately!"
+  },
+  {
+    "id": 4,
+    "question": "How much water should you store per person for emergency preparedness?",
+    "options": ["1 gallon per day", "3 gallons per day", "5 gallons per day", "Half gallon per day"],
+    "answer": "1 gallon per day",
+    "correctMsg": "💧 Great! 1 gallon per person per day for at least 3 days is recommended!",
+    "wrongMsg": "💦 Not quite! The recommendation is 1 gallon per person per day for emergencies."
+  },
+  {
+    "id": 5,
+    "question": "What should be in your emergency kit?",
+    "options": [
+      "Only food and water",
+      "Flashlight, batteries, first aid, radio",
+      "Just a phone charger",
+      "Only medications"
+    ],
+    "answer": "Flashlight, batteries, first aid, radio",
+    "correctMsg": "🎒 Perfect! A well-stocked emergency kit saves lives!",
+    "wrongMsg": "📦 Incomplete! Your kit needs flashlight, batteries, first aid supplies, and radio too!"
+  },
+  {
+    "id": 6,
+    "question": "During a tornado warning, where is the safest place to be?",
+    "options": ["Top floor", "Basement or lowest floor", "Near large windows", "In a car"],
+    "answer": "Basement or lowest floor",
+    "correctMsg": "🌪️ Excellent! Lowest floor, interior room, away from windows is safest!",
+    "wrongMsg": "⛈️ Dangerous! Get to the lowest floor, interior room, away from windows!"
+  },
+  {
+    "id": 7,
+    "question": "What does a hurricane watch mean?",
+    "options": [
+      "Hurricane is happening now",
+      "Hurricane possible within 48 hours",
+      "Hurricane has passed",
+      "No danger"
+    ],
+    "answer": "Hurricane possible within 48 hours",
+    "correctMsg": "🌀 Correct! A watch means conditions are possible - time to prepare!",
+    "wrongMsg": "🌊 Not right! A watch means hurricane conditions are possible within 48 hours - prepare now!"
+  }
+]
